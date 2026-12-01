@@ -5,7 +5,8 @@ Este arquivo guarda as regras que as ferramentas de `trabalho/` aplicam. Cada re
 | Ferramenta | Situação |
 |---|---|
 | /darf | **Aprovado em 12/11/2026** (decisões D1 a D7 como propostas); programado em `trabalho/darf/`, 21 testes passando |
-| /ipca-curva, /regressiva, /comparar | Ainda não pesquisadas |
+| /regressiva | Base dos 12% do PGBL pesquisada (seção no fim); resto não pesquisado |
+| /ipca-curva, /comparar | Ainda não pesquisadas |
 
 ---
 
@@ -180,3 +181,16 @@ Opções, termo, futuro, ouro, aluguel de ações, ETF, venda a descoberto, oper
 | F20 | Lei Complementar 224/2025 (Câmara) | 26/12/2025 | https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-224-26-dezembro-2025-798608-publicacaooriginal-177629-pl.html |
 
 Todas as fontes foram abertas e lidas em 11 e 12/11/2026.
+
+---
+
+# PGBL: base dos 12% (para o /regressiva)
+
+Pesquisa feita em 01/12/2026, na fonte F2 (Perguntas e Respostas IRPF 2026, versão de 23/04/2026).
+
+1. **Regra geral.** A dedução do PGBL fica limitada a 12% do "total dos rendimentos computados na determinação da base de cálculo do imposto devido na declaração". Ou seja, só conta o que é **tributável na Declaração de Ajuste Anual**. Exige também contribuir para o INSS ou regime próprio, salvo aposentado ou pensionista [F2, pergunta 335].
+2. **Aluguel: conta.** O aluguel recebido por pessoa física paga carnê-leão (se o inquilino é pessoa física) ou tem retenção na fonte (se é empresa), e em ambos os casos entra no ajuste anual [F2, pergunta 207].
+3. **Bônus pago como salário ou gratificação: conta.** Gratificações e prêmios pagos pela empresa são, em regra, "tributáveis na fonte e na Declaração de Ajuste Anual" [F2, pergunta 248].
+4. **PLR: não conta.** A participação nos lucros ou resultados é tributada exclusivamente na fonte e "não integrará a base de cálculo do imposto devido pelo beneficiário na Declaração de Ajuste Anual" [F2, pergunta 179].
+5. **13º salário: não conta.** É tributado exclusivamente na fonte, em separado [F2, pergunta 279]. Não reli o texto da pergunta 279 para o salário de empregado; ela trata de pensão e proventos.
+6. **Não achei** regra para "bônus" como nome genérico. O que decide é como a empresa paga e informa no comprovante de rendimentos: em "rendimentos tributáveis" conta; em "tributação exclusiva" (PLR, 13º) não conta.
